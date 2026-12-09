@@ -1,0 +1,6 @@
+{
+  "name": "Alfresco Edition — Luxury Outdoor & Patio Furniture",
+  "description": "Handcrafted braided rope furniture, all-weather wicker daybeds, architectural garden parasols, and cast aluminium dining sets delivered across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
